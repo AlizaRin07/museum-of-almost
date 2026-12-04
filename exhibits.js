@@ -1,0 +1,25 @@
+// object name (spaces and punctuation removed) → photo shown in the vitrine
+window.EXHIBIT_IMAGES = {
+ "Amessagetypedanddeleted": "assets/exhibits/10.webp",
+ "Acollarwithnonametag": "assets/exhibits/18.webp",
+ "Ablankhospitalbracelet": "assets/exhibits/15.webp",
+ "Anelevatorbuttonstilllit": "assets/exhibits/13.webp",
+ "Astampedpostcardthatwasneversent": "assets/exhibits/09.webp",
+ "Acamerawithitslenscapon": "assets/exhibits/32.webp",
+ "Acardwithonewordonit": "assets/exhibits/11.webp",
+ "Atornfairticket": "assets/exhibits/19.webp",
+ "Acompletelydryumbrella": "assets/exhibits/30.webp",
+ "Ajarofrainwater": "assets/exhibits/31.webp",
+ "Asingleglove": "assets/exhibits/01.webp",
+ "Aposterforashowthatneverhappened": "assets/exhibits/16.webp",
+ "Ajarofslightlyawkwardair": "assets/exhibits/28.webp",
+ "Aflattenedtennisball": "assets/exhibits/20.webp",
+ "Anunpunchedticket": "assets/exhibits/24.webp",
+ "Abookwithtwobookmarks": "assets/exhibits/12.webp",
+ "Asentencefoldedinhalf": "assets/exhibits/27.webp",
+ "Anunopenedcanofpaint": "assets/exhibits/17.webp",
+ "Aninvitationneveranswered": "assets/exhibits/14.webp",
+ "Acoinpursewithexactchange": "assets/exhibits/26.webp",
+ "Acupandapostcard": "assets/exhibits/03.webp",
+ "Adisposablesleepmask": "assets/exhibits/t2.webp"
+};
